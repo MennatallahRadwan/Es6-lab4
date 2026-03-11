@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bands</title>
+    <style>
+        body {
+            font-family: 'Lucida Sans';
+            padding: 30px;
+            background-color: #fafafa;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: purple;
+        }
+
+        select {
+            padding: 4px 10px;
+            border: 2px solid purple;
+            border-radius: 5px;
+            background-color: #fff9c4;
+            font-weight: bold;
+            margin-right: 10px;
+            font-family: 'Lucida Sans';
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <label for="band">Band:</label>
+        <select id="band">
+            <option value="">Please select a band</option>
+        </select>
+
+        <label for="artist">Artist:</label>
+        <select id="artist">
+            <option value="">Please select an artist</option>
+        </select>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
